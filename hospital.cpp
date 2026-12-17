@@ -185,8 +185,9 @@ bool readName(string& name) {
 
     name = line.substr(start, end - start + 1);
     for (int i = 0; i < (int)name.length(); i++) {
-        char c = name[i];
-        bool letter = (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z');
+        unsigned char c = name[i];
+        // Bytes from 128 up belong to letters like ş and ğ.
+        bool letter = (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z') || c >= 128;
         if (!letter) return false;
     }
     return true;

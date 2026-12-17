@@ -25,4 +25,4 @@ g++ -std=c++17 hospital.cpp -o hospital
 ./hospital
 ```
 
-`test_report.pdf` has the test scenarios (empty structures, FIFO/LIFO order, full queue, full stack, circular reuse) with terminal screenshots.
+`test_report.pdf` has the test scenarios (empty structures, FIFO/LIFO order, full queue, full stack, circular reuse) with terminal screenshots. `bash test.sh` checks which patient names are accepted.
